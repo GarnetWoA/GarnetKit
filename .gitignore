@@ -1,0 +1,14 @@
+/wdk/
+/sdk/
+/.ready
+/setup.*/
+/osslsigncode-pkg/
+/testcert.*
+*.pfx
+*.key
+*.sys
+*.obj
+*.lib
+*.log
+*.tmp
+*.deb
