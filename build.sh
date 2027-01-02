@@ -13,7 +13,7 @@ clang-cl --target=aarch64-pc-windows-msvc -m64 /kernel /nologo /c /Od /Z7 \
   /I"$WDK/Include/10.0.26100.0/km" /I"$WDK/Include/10.0.26100.0/km/crt" \
   /I"$SDK/Include/10.0.26100.0/shared" /I"$WDK/Include/10.0.26100.0/shared" \
   /I"$WDK/Include/10.0.26100.0/um" /I"$WDK/Include/wdf/kmdf/1.15" \
-  /Fo"$D/hello.obj" "$D/hello.c"
+  /Fo"$D/hello.obj" -- "$D/hello.c"
 
 # /driver is a link-only option; clang-cl rejects it. /nodefaultlib removes the
 # user-mode CRT defaults; bufferoverflowfastfailk.lib provides /GS + CFG symbols.
